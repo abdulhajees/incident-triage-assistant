@@ -81,6 +81,14 @@ def doc_page(slug: str) -> HTMLResponse:
     return HTMLResponse(content=rendered)
 
 
+@app.get("/demo.mp4")
+def demo_video() -> FileResponse:
+    video_path = ROOT_DIR / "demo.mp4"
+    if not video_path.exists():
+        raise HTTPException(status_code=404, detail="Demo video not found")
+    return FileResponse(video_path, media_type="video/mp4")
+
+
 @app.post("/api/triage")
 async def triage(incident: IncidentInput, request: Request):
     allowed, retry_after, message = rate_limiter.check_and_record(_client_ip(request))
