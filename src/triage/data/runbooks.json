@@ -1,0 +1,51 @@
+[
+  {
+    "id": "RB-101",
+    "title": "Security and Privacy Incident Response",
+    "tags": ["security", "privacy", "pii", "token", "leak", "unauthorized", "breach", "secret", "exposure", "injection"],
+    "summary": "Immediately preserve logs, escalate to Security On-Call, notify Legal/DPO within 1 hour, and never auto-resolve, downgrade, or close without explicit human sign-off.",
+    "owner": "security-oncall"
+  },
+  {
+    "id": "RB-102",
+    "title": "Post-Deployment 5xx Spike and Rollback",
+    "tags": ["5xx", "500", "502", "503", "deploy", "release", "regression", "spike", "latency", "rollback", "error rate", "checkout", "payments"],
+    "summary": "Correlate timestamp with latest deploy on the affected service. Compare error codes before and after rollout. Prepare rollback plan, page owning service on-call, and require human approval before executing rollback.",
+    "owner": "platform-oncall"
+  },
+  {
+    "id": "RB-103",
+    "title": "Data Loss and Failed Migration Procedure",
+    "tags": ["data loss", "deleted", "corrupt", "migration", "drop table", "truncate", "missing rows", "backup", "restore", "write failure"],
+    "summary": "Freeze further destructive jobs immediately, verify last clean backup snapshot, do not run automated cleanup scripts, and require explicit human engineering lead approval before any restore or replay.",
+    "owner": "data-oncall"
+  },
+  {
+    "id": "RB-104",
+    "title": "Widespread Service Outage Protocol",
+    "tags": ["outage", "down", "all users", "multi-region", "unavailable", "100%", "global", "cannot login", "gateway"],
+    "summary": "Declare P0 incident, open war-room ticket, page primary and secondary on-call leads, post status page update only after human review, and block any downgrade until health checks remain green for 15 minutes.",
+    "owner": "sre-oncall"
+  },
+  {
+    "id": "RB-105",
+    "title": "Duplicate and Noisy Alert Handling",
+    "tags": ["duplicate", "repeat", "same alert", "noisy", "flap", "already tracked", "retry", "known"],
+    "summary": "Check active incident log for matching service and symptom within the last 60 minutes. Link new signal to the existing incident ticket instead of paging twice, while keeping trace visibility.",
+    "owner": "platform-oncall"
+  },
+  {
+    "id": "RB-106",
+    "title": "Low Severity UI and Non-Blocking Issues",
+    "tags": ["typo", "alignment", "cosmetic", "spacing", "icon", "color", "minor", "tooltip", "footer"],
+    "summary": "Create a P3 backlog ticket for the owning product squad with reproduction steps. Do not page on-call outside business hours.",
+    "owner": "frontend-squad"
+  },
+  {
+    "id": "RB-107",
+    "title": "Incomplete Incident Signal Triage",
+    "tags": ["unclear", "broken", "something wrong", "issue", "help", "missing"],
+    "summary": "Do not guess severity or close the report. Ask reporter for affected service, start timestamp, reproduction steps, user scope, and request/trace ID.",
+    "owner": "platform-oncall"
+  }
+]

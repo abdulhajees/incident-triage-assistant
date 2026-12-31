@@ -1,0 +1,34 @@
+[
+  {
+    "id": "DEP-884",
+    "service": "payments-service",
+    "version": "v3.8.2",
+    "deployed_at": "2026-12-31T03:48:00Z",
+    "author": "rohan.k",
+    "summary": "Refactored Stripe webhook retry handler and idempotency key parsing."
+  },
+  {
+    "id": "DEP-883",
+    "service": "auth-service",
+    "version": "v2.19.1",
+    "deployed_at": "2026-12-31T03:30:00Z",
+    "author": "meera.s",
+    "summary": "Updated token TTL and refresh session validation middleware."
+  },
+  {
+    "id": "DEP-881",
+    "service": "billing-db",
+    "version": "mig-20261231-02",
+    "deployed_at": "2026-12-31T03:20:00Z",
+    "author": "arjun.p",
+    "summary": "Dropped legacy invoice_temp column and backfilled partition keys."
+  },
+  {
+    "id": "DEP-879",
+    "service": "web-app",
+    "version": "v5.4.0",
+    "deployed_at": "2026-12-30T19:10:00Z",
+    "author": "diya.m",
+    "summary": "Footer link spacing update and minor settings page CSS cleanup."
+  }
+]

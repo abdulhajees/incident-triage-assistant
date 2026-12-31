@@ -1,0 +1,32 @@
+[
+  {
+    "id": "INC-2026-089",
+    "status": "open",
+    "service": "checkout-api",
+    "symptom": "Elevated HTTP 500 timeout alerts from checkout-api after Redis pool saturation",
+    "severity": "p1_high",
+    "opened_at": "2026-12-31T03:40:00Z",
+    "ticket_id": "TICK-4410",
+    "summary": "Active incident tracking intermittent checkout-api 500 responses tied to Redis connection pool exhaustion."
+  },
+  {
+    "id": "INC-2026-074",
+    "status": "resolved",
+    "service": "auth-service",
+    "symptom": "JWT issuer mismatch after auth config rollout caused 401 spikes",
+    "severity": "p1_high",
+    "opened_at": "2026-12-22T11:15:00Z",
+    "ticket_id": "TICK-4312",
+    "summary": "Resolved by reverting auth-service v2.14.0 config secret mapping and rotating cached JWKS keys."
+  },
+  {
+    "id": "INC-2026-061",
+    "status": "resolved",
+    "service": "exports-worker",
+    "symptom": "Customer export bucket ACL misconfiguration briefly exposed signed CSV links",
+    "severity": "p0_critical",
+    "opened_at": "2026-12-10T08:02:00Z",
+    "ticket_id": "TICK-4198",
+    "summary": "Escalated to Security On-Call, rotated signing keys, audited access logs, and added automated ACL check."
+  }
+]

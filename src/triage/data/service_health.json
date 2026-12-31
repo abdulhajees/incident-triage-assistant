@@ -1,0 +1,58 @@
+[
+  {
+    "service": "checkout-api",
+    "status": "degraded",
+    "error_rate_pct": 14.2,
+    "p95_latency_ms": 1820,
+    "region": "ap-south-1",
+    "updated_at": "2026-12-31T04:05:00Z"
+  },
+  {
+    "service": "payments-service",
+    "status": "degraded",
+    "error_rate_pct": 21.8,
+    "p95_latency_ms": 2410,
+    "region": "ap-south-1",
+    "updated_at": "2026-12-31T04:05:00Z"
+  },
+  {
+    "service": "auth-service",
+    "status": "degraded",
+    "error_rate_pct": 8.6,
+    "p95_latency_ms": 940,
+    "region": "multi-region",
+    "updated_at": "2026-12-31T04:04:00Z"
+  },
+  {
+    "service": "api-gateway",
+    "status": "down",
+    "error_rate_pct": 92.4,
+    "p95_latency_ms": 9500,
+    "region": "multi-region",
+    "updated_at": "2026-12-31T04:06:00Z"
+  },
+  {
+    "service": "exports-worker",
+    "status": "healthy",
+    "error_rate_pct": 0.4,
+    "p95_latency_ms": 380,
+    "region": "ap-south-1",
+    "updated_at": "2026-12-31T04:05:00Z"
+  },
+  {
+    "service": "web-app",
+    "status": "healthy",
+    "error_rate_pct": 0.1,
+    "p95_latency_ms": 210,
+    "region": "ap-south-1",
+    "updated_at": "2026-12-31T04:05:00Z"
+  },
+  {
+    "service": "billing-db",
+    "status": "degraded",
+    "error_rate_pct": 37.5,
+    "p95_latency_ms": 4200,
+    "region": "ap-south-1",
+    "updated_at": "2026-12-31T04:05:00Z"
+  }
+]
